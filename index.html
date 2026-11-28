@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamburg vs Bayern - Quick Facts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hamburg vs Bayern</h1>
+    <p class="tagline">A compact, responsive comparison</p>
+  </header>
+  <main class="container">
+    <section class="card" id="comparison">
+      <div class="city-switch">
+        <button aria-label="Hamburg" data-city="hamburg" class="active">Hamburg</button>
+        <button aria-label="Bayern" data-city="bayern">Bayern</button>
+      </div>
+      <div class="grid">
+        <div class="panel" id="population">
+          <h3>Population</h3>
+          <p class="value" data-key="population">1.85M</p>
+        </div>
+        <div class="panel" id="area">
+          <h3>Area</h3>
+          <p class="value" data-key="area">755 km²</p>
+        </div>
+        <div class="panel" id="season">
+          <h3>Top Sport</h3>
+          <p class="value" data-key="sport">Football</p>
+        </div>
+        <div class="panel" id="clock">
+          <h3>Local Time</h3>
+          <p class="value" id="clock-face">--:--</p>
+        </div>
+      </div>
+      <button class="btn" id="refresh">Update Data</button>
+    </section>
+  </main>
+  <footer class="footer">© 2026 Hamburg-Bayern Demo</footer>
+  <script src="script.js"></script>
+</body>
+</html>
